@@ -2,6 +2,11 @@
 
 How to bring `ZILCH` back to life again.
 
+> **Follow-ups:**
+> [ZIL-Tool-Chain](https://github.com/ZoBoRf/ZIL-Tool-Chain)
+> and its follow-up
+> [ZIL-Tool-Chain-Revisited](https://github.com/ZoBoRf/ZIL-Tool-Chain-Revisited).
+
 ## Motivation
 
 Since I was a teenager, I wanted to know the
